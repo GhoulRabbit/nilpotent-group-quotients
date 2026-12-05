@@ -1,0 +1,140 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=26mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Times New Roman}\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}\setlength{\parindent}{1.15em}\setlength{\emergencystretch}{2em}
+\raggedbottom\widowpenalty=6500\clubpenalty=6500\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\N}{\mathbb N}\newcommand{\F}{\mathbb F}\newcommand{\Z}{\mathbb Z}
+\newcommand{\emb}{\sqsubseteq_{\rm ind}}\newcommand{\Hyp}{\mathcal H}
+\newcommand{\epi}{\leq_{\rm epi}}\newcommand{\ret}{\leq_{\rm ret}}
+\hypersetup{pdftitle={Quotients and retracts of class-two groups of bounded exponent},pdfauthor={Zirun Nie},pdflang={en}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries Quotients and retracts of class-two groups of bounded exponent\par}
+\vspace{6pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}\vspace{3pt}6 December 2026
+\end{center}
+\noindent\textbf{Abstract.}
+For every odd prime $p$, the continuous quotient and retract relations on countably based profinite groups of class two and exponent $p$ are complete analytic quasi-orders. At $p=2$ the same holds at exponent four. It already holds for closed subgroups of the countable power of the finite Heisenberg group over $\F_p$. The discrete construction gives the same conclusions for countable locally finite groups. From any epimorphism between two groups in the construction, the rank-two part of the scalar commutator forms recovers an induced graph embedding. Conversely each such embedding gives a split epimorphism. For topologically finitely generated profinite sources the ordinary quotient relation falls to $G_\delta$ in subgroup coding; the bound is sharp even with procyclic pro-$p$ sources and target $\Z_p$.
+
+\section{Which information survives a quotient?}
+A finite upper unitriangular matrix has three entries above the diagonal. Two of them add independently; their cross term changes the third. Take many such matrices and require certain entries in different factors to be equal or to add to a third. We show how to arrange those linear conditions so that every quotient onto another group in the family must remember an induced copy of a prescribed graph. The construction uses the same finite group in every factor, even when the graph is infinite.
+
+Write $H\epi G$ if there is an epimorphism $G\to H$ and $H\ret G$ if there exist homomorphisms $\pi:G\to H$, $\sigma:H\to G$ with $\pi\sigma=\mathrm{id}_H$. All homomorphisms in the profinite setting are continuous. A quasi-order is complete analytic if it is analytic and every analytic quasi-order on a standard Borel space reduces to it by a Borel map.
+
+Gao, Li, Nies and Paolini \cite{glnp} established completeness for the quotient relation on all countable groups via a Coxeter group construction. Mekler \cite{mekler} encoded graphs in countable class-two groups, and Nies \cite[Theorem~7.1]{nies} used profinite class-two groups of odd prime exponent to encode graph \emph{isomorphism}. A group formula recovering a graph up to isomorphism need not be respected by a quotient map. The invariant used here is the rank of a bilinear form: pullback along a surjective linear map preserves rank exactly. This also works in characteristic two.
+
+Let $\Hyp_p=\operatorname{UT}_3(\F_p)$ be the finite Heisenberg group. Profinite groups are coded as closed subgroups of a countable product of finite groups with the usual compact hyperspace topology. A universal ambient product is obtained by including infinitely many copies of each finite symmetric group. Countably infinite discrete groups are coded by their operation tables on $\N$.
+
+\begin{theorem}\label{main}
+Fix a prime $p$. Both $\epi$ and $\ret$ are complete analytic on the closed subgroups of $\Hyp_p^{\N}$. They are already complete on countably based pro-$p$ groups of nilpotency class two and exponent $p$ for odd $p$, or exponent four for $p=2$. Both conclusions about complexity also hold on countable, residually finite, locally finite class-two groups of the indicated exponents.
+\end{theorem}
+
+The discrete and compact witnesses will come from a single formula. In both settings, for every graph in the construction the test of having a quotient of a certain \emph{fixed} isomorphism type is already analytic-hard as the source varies. At exponent two every group is an elementary abelian $2$-group. Its countable discrete isomorphism type is specified by the dimension of a vector space, and its compact metrizable type by the dimension of the discrete dual vector space. The possible dimensions in either case are the finite cardinals and $\aleph_0$; comparison of these dimensions gives a Borel test. In particular exponent three is the first exponent where Theorem~\ref{main} can hold.
+
+\section{A class-two group attached to a graph}
+Put $k=\F_p$ and fix a simple graph $A$ on $\N$. First take $X=k^{\{*\}\cup\N}$ with the product topology. Denote its coordinate functionals by $e_*$ and $e_i$. Form a list $W_A$ of nonzero functionals with multiplicities $m_w$ as follows:
+\[
+\begin{array}{c|c}
+ w & m_w\\ \hline
+ e_* & 4\\
+ e_i\quad(i\in\N)&3\\
+ e_i+e_j\quad(i<j,\ ij\text{ an edge})&1\\
+ e_*+e_i+e_j\quad(i<j,\ ij\text{ a nonedge})&1 .
+\end{array}
+\]
+Distinct rows or indices give distinct lines $kw$. For each $w$ take $Y_w=k^{m_w}$ and a second copy $Z_w=k^{m_w}$, with the displayed coordinate identification. Put $Y=\prod_wY_w$, $Z=\prod_wZ_w$. On $X\times Y\times Z$ define multiplication by
+\begin{equation}\label{law}
+ (a,b,c)(a',b',c')=
+ (a+a',\,b+b',\,c+c'+(w(a)b'_w)_w).
+\end{equation}
+Call the resulting group $P_A$. Replacing the three countable products by algebraic direct sums gives a countable group $D_A$ with the same multiplication. It is a dense subgroup of $P_A$ in these coordinates. When $a$ has finite support it can still have $w(a)\ne0$ for infinitely many $w$, but the support of the cross term in the discrete group lies in the support of $b'$.
+
+One can see associativity directly by bilinearity, or embed the group into a power of $\Hyp_p$. For each $w$ and coordinate $j$ of $Y_w$, use the three matrix entries $(w(a),b_{w,j},c_{w,j})$, in positions $12,23,13$. These form a homomorphism by matrix multiplication which is injective because the coordinate weights recover $a$. The compact image is closed. Finite projections are finite $p$-groups, and both constructions have the exponents in the theorem: the $n$th power has entries $na,nb,nc+\binom n2(w(a)b_w)_w$. At $p=2$ there are elements with nonzero square. Both groups have nontrivial central commutators. Any finitely generated subgroup is finite, since in class two every word on $r$ generators can be collected into powers of those generators and their $\binom r2$ pairwise commutators, all of bounded order.
+
+Write $G_A$ for either construction within its own category. The commutator, with convention $xyx^{-1}y^{-1}$, takes its values in $Z$ and on $U=X\oplus Y$ is the alternating map
+\begin{equation}\label{comm}
+ [u,u']_w=w(a)b'_w-w(a')b_w .
+\end{equation}
+The subgroup generated by the commutators contains every individual coordinate of $Z$, by choosing $a$ with $w(a)=1$ and $b'$ supported at $w$. It equals $Z$ in the discrete case and is dense in $Z$ in the compact case. Thus an epimorphism $G_A\to G_B$ gives surjective linear maps $\alpha:U_A\to U_B$ and $\gamma:Z_A\to Z_B$. In the compact case the image of $Z_A$ is closed and contains all commutators of $G_B$; continuity gives the reverse inclusion in $Z_B$. This is the only closure operation needed in passing between the two settings.
+
+\section{Recovering the vertices from rank two}
+For a linear functional $\lambda$ on $Z$ define the scalar alternating form $B_\lambda(u,v)=\lambda([u,v])$. Use continuous functionals in the compact setting and the full algebraic dual in the discrete one. In particular a discrete functional may have nonzero restrictions to infinitely many $Z_w$. Define the rank of a form as the dimension of the image of the map $u\mapsto B_\lambda(u,\cdot)$. For an epimorphism the identity
+\[
+ B_{\gamma^*\lambda}=\alpha^*B_\lambda
+\]
+preserves that rank, since $\alpha$ is onto and its dual is injective. Denote by $L_w\subset Z^*$ the $m_w$-dimensional subspace of functionals supported on $Z_w$ alone.
+
+\begin{lemma}\label{ranks}
+The nonzero functionals giving rank two are exactly the nonzero elements of the spaces $L_w$. A linear subspace consisting of zero and such functionals is contained in one $L_w$.
+\end{lemma}
+\begin{proof}
+For nonzero $\lambda\in L_w$, write $\ell=\lambda|_{Z_w}$ as a functional of $b_w$. Then $B_\lambda=w\wedge\ell$, with $\ell$ extended by zero on $X$ and the other $Y$-blocks. Its image in $U^*$ is exactly the plane $\langle w,\ell\rangle$, because $w$ and $\ell$ are independent.
+
+If $\lambda$ is nonzero on distinct blocks $w,v$, choose $b_w,b_v$ in those two separate blocks on which the two restrictions have value one. Choose $a_1,a_2\in X$ with $(w(a_1),v(a_1))=(1,0)$ and $(w(a_2),v(a_2))=(0,1)$. Such choices can have finite support because $w,v$ are independent finite-coordinate functionals. On the four vectors $a_1,a_2,b_w,b_v$ the form has rank four by \eqref{comm}. This argument also covers functionals with infinite support on the discrete side. Finally the sum of nonzero elements in two different $L_w$'s has rank at least four. This proves both assertions.
+\end{proof}
+
+\begin{theorem}\label{faithful}
+In each of the two categories, and for any countably infinite simple graphs $A,B$,
+\[
+ B\emb A\quad\Longleftrightarrow\quad
+ G_B\ret G_A\quad\Longleftrightarrow\quad G_B\epi G_A .
+\]
+Here $\emb$ denotes induced graph embeddability.
+\end{theorem}
+\begin{proof}
+Suppose first that $\pi:G_A\to G_B$ is onto and use the maps $\alpha,\gamma$ above. The injection $\gamma^*$ sends each target $L_w$ into one source $L_{w'}$ by Lemma~\ref{ranks}. The target anchor block has dimension four, forcing its image to be the entire source anchor block. Each target vertex block of dimension three must therefore map to a source vertex block: it cannot fit in a pair block, and its image is disjoint from the already occupied anchor block. Distinct vertex blocks go to distinct vertex blocks, since each fills its image block. This gives an injection $f$ of the vertices of $B$ into those of $A$.
+
+For any of these blocks of dimension at least two, the alternating forms of two independent members have image planes $\langle w,\ell_1\rangle$ and $\langle w,\ell_2\rangle$ whose intersection is precisely $kw$. The image plane of the pullback of a form is the pullback of its image plane, since $\alpha$ is onto. Moreover the injection $\alpha^*$ preserves the intersection of two subspaces. Applying this to the two forms and their images in the same source block yields
+\[
+ \alpha^*(e_*^B)=c_*e_*^A,\qquad
+ \alpha^*(e_i^B)=c_i e_{f(i)}^A,\qquad c_*,c_i\in k^\times .
+\]
+These equalities are in $U_A^*$, including the assertion that the functionals vanish on $Y_A$.
+
+Now consider vertices $i\ne j$ of $B$. A nonzero functional supported on their pair block again pulls back to a rank-two form. Its source image plane is $\langle v,\ell\rangle$ for one source weight $v$, and contains the pullback of the target pair weight $w$. Among functionals vanishing on $Y_A$, this plane contains just the line $kv$, since $\ell$ is nonzero on its private $Y$-block. But $\alpha^*w$ is supported on the two coordinates $f(i),f(j)$ when $ij$ is an edge of $B$, and on those coordinates together with the anchor when it is a nonedge. None of these coefficients vanish. Only the corresponding pair block of $A$ can have that support, and it must have the indicated edge status. Hence $f$ is an induced embedding.
+
+Conversely, from an induced embedding restrict $a$ to the anchor and image vertices, and keep precisely the $b,c$ blocks of the anchor, selected vertices and their pairs. Relabel by the embedding. The selected weights agree under restriction, so \eqref{law} makes this an epimorphism. Extending by zero on all omitted coordinates of $a,b,c$ gives a homomorphic section: every omitted cross term has zero $b'$-coordinate. Both maps are continuous for products and preserve finite supports for sums. A retraction is in particular a quotient, giving all implications.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Induced embeddability of countable graphs is a complete analytic quasi-order \cite[Theorem~3.1]{lr}. The finite parameters in \eqref{law} depend on the status of just one edge for each pair block. Thus the direct-sum group operation on a fixed enumeration of finite-support triples is Borel (indeed continuous in the operation-table topology). For the compact coding use the displayed embedding into $\Hyp_p^{\N}$, ordering its coordinates by the anchor, vertices and unordered pairs, independent of the graph. Every projection to finitely many factors is determined by finitely many adjacency bits, because the possible values of the relevant coordinates of $a,b,c$ form a fixed finite set. Such projections determine the hyperspace topology on closed subsets of a countable product of finite sets, making the compact-group coding continuous.
+
+In the discrete category homomorphisms, surjectivity and the section identity are Borel predicates on functions and group laws, giving the analytic upper bounds. For compact groups a continuous homomorphism is coded by its closed graph, a closed subgroup of $G\times H$ projecting onto $G$ and injectively in that projection. This is a Borel condition in the compact hyperspace: existence of two points with the same first coordinate and second coordinates at distance at least $1/n$ is a compact projection test. Equality of the second projection to $H$ expresses surjectivity. A section is witnessed by a second closed graph $S\subseteq H\times G$ of a map on all of $H$, whose coordinate transpose is contained in the first graph. Thus $\epi$ and $\ret$ are analytic. The graph reduction of Theorem~\ref{faithful} gives the lower bounds. The class-two and exponent conditions are identities (with an inequality witnessing exactness); residual finiteness for our discrete witnesses follows from their faithful representation in a product of finite groups. If coding the entire discrete class, residual finiteness is Borel for these locally finite bounded-exponent groups as well: for each nonidentity element $a$ require a finite group $K$ and a homomorphism to $K$ moving $a$. For fixed $K$ the assignment space $K^{\N}$ is compact, and the requirements on a finite part of a homomorphism are closed, so existence is Borel. Local finiteness is Borel by testing finite subsets.
+\end{proof}
+
+\begin{corollary}\label{target}
+In either construction, admitting $G_{K_\omega}$ as a quotient, and admitting it as a retract, are analytic-complete tests of a varying source. In the compact construction on the indicated power of $\Hyp_p$ the hardness holds under continuous reductions. Moreover $G_A\cong G_B$ precisely when $A\cong B$.
+\end{corollary}
+\begin{proof}
+The quotient and retraction tests on the displayed inputs ask whether $A$ contains an infinite clique. The comparability graph of a tree on $\N$ contains such a clique exactly when the tree has an infinite branch. Absent nodes can be included as isolated vertices, making the reduction continuous. Ill-foundedness of trees is analytic-complete. For the isomorphism assertion, applying the proof of Theorem~\ref{faithful} to an isomorphism and its inverse shows that their induced vertex maps are inverse: each is determined by the pullback of its full three-dimensional block. Graph isomorphisms give group isomorphisms by relabelling.
+\end{proof}
+
+\section{The finitely generated boundary}
+One sees a much lower complexity in the same subgroup coding when the profinite source is topologically finitely generated. The classical finite-quotient criterion is recalled in \cite[Lemma~1.3.2]{fehm}. Its topological complexity depends on how the groups are presented; here the precise coding is part of the assertion.
+
+\begin{theorem}\label{boundary}
+In the compact hyperspace of closed subgroups of a universal product of finite groups, the continuous quotient relation is relatively $G_\delta$ on pairs with topologically finitely generated source. The bound is $\Pi^0_2$-sharp even for procyclic pro-$p$ sources and the single fixed target $\Z_p$, for each prime $p$.
+\end{theorem}
+\begin{proof}
+For a finite group $E$, let $O_E$ consist of sources surjecting continuously onto $E$. Any such map factors through some finite coordinate projection of the source, since its kernel is open. Which finite group occurs as that projection is a clopen test, so $O_E$ is open. For a finitely generated $G$, the criterion states that $G\twoheadrightarrow H$ if and only if every continuous finite quotient of $H$ is a quotient of $G$. To see sufficiency, write $H=\varprojlim H_n$ along a nested sequence of finite quotients. Each set of epimorphisms $G\to H_n$ is nonempty and finite, since the images of a finite generating tuple determine the map. Restriction from later stages gives an infinite finitely branching tree of compatible finite strings of epimorphisms. A branch yields a continuous map into $H$ with every finite projection onto. Its image is compact and dense, hence all of $H$. The criterion, as a set of pairs, agrees on the stated domain with
+\[
+ \bigcap_{E\text{ finite}}\{(G,H):H\notin O_E\ \text{or}\ G\in O_E\}.
+\]
+Each term is $G_\delta$ as a union of a closed and an open set in a metric space.
+
+For sharpness take a binary array $x(i,j)$. The requirement that each row contain a $1$ is $\Pi^0_2$-complete. In the fixed ambient product $\prod_{n\ge1,j\ge0}C_{p^n}$ define an element $g_x$ as follows. Its $(n,j)$-coordinate is $1$ in additive notation if $j$ is the first stage by which each of the first $n$ rows has displayed a $1$, and is $0$ otherwise. Every coordinate is determined by finitely many bits. The closed subgroup $K_x=\overline{\langle g_x\rangle}$ varies continuously since each finite projection is the cyclic subgroup generated by the corresponding projection of $g_x$. Its coordinate orders are unbounded exactly when every row has a $1$. In that case $a\mapsto a g_x$ is a continuous surjection from $\Z_p$ onto $K_x$ with kernel $\bigcap_n p^n\Z_p=0$. Otherwise $K_x$ is finite cyclic. Thus $K_x$ surjects onto the fixed target $\Z_p$ exactly on the specified $\Pi^0_2$-complete set. All these factors and the fixed target embed as closed subgroups in the universal ambient product, with the same finite-coordinate topology.
+\end{proof}
+
+\noindent\textbf{Acknowledgment.} This work grew out of my search for explicit questions about quotients of countable groups. Astra, an OpenAI system, developed the bilinear construction and proofs and assisted in writing the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{glnp} S.~Gao, F.~Li, A.~Nies and G.~Paolini, \emph{The epimorphism relation among countable groups is a complete analytic quasi-order}, Bull.\ Lond.\ Math.\ Soc.\ \textbf{58} (2026), e70375. \href{https://doi.org/10.1112/blms.70375}{doi:10.1112/blms.70375}.
+\bibitem{mekler} A.~H.~Mekler, \emph{Stability of nilpotent groups of class 2 and prime exponent}, J.~Symbolic Logic \textbf{46} (1981), 781--788. \href{https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/stability-of-nilpotent-groups-of-class-2-and-prime-exponent/E5D052EA60A63C4038A159AE6179C84A}{Journal record}.
+\bibitem{nies} A.~Nies, \emph{The complexity of isomorphism between countably based profinite groups}, Section~7. \href{https://arxiv.org/abs/1604.00609}{arXiv:1604.00609}.
+\bibitem{lr} A.~Louveau and C.~Rosendal, \emph{Complete analytic equivalence relations}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{357} (2005), 4839--4866. \href{https://doi.org/10.1090/S0002-9947-05-04005-5}{doi:10.1090/S0002-9947-05-04005-5}.
+\bibitem{fehm} A.~Fehm, \emph{Decidability of Large Fields of Algebraic Numbers}, doctoral thesis, Tel Aviv University, 2010, Lemma~1.3.2. \href{https://tu-dresden.de/mn/math/algebra/fehm/ressourcen/dateien/thesis.pdf?lang=en#page=18}{Text of the criterion}.
+\end{thebibliography}
+\end{document}
