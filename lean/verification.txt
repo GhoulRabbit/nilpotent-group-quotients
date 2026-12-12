@@ -1,0 +1,133 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+All local modules rebuilt in an empty object directory.
+Dependency and toolchain pins are in lakefile.toml and lean-toolchain.
+Compiler option: -DwarningAsError=true
+
+TwoBits.lean  SHA-256 c7e91f132b8e6c41c9b83be8e186c4cedad19fa59e84864ab564eb60bd8ad153
+  TwoStep.test_supp [Classical.choice, Quot.sound, propext]
+  TwoStep.weight_supp [Classical.choice, Quot.sound, propext]
+  TwoStep.index_bits [Classical.choice, Quot.sound, propext]
+  TwoStep.bit_along [Classical.choice, Quot.sound, propext]
+  TwoStep.endpoints [Classical.choice, Quot.sound, propext]
+  TwoStep.recovered [Classical.choice, Quot.sound, propext]
+  TwoStep.width_eq [Classical.choice, Quot.sound, propext]
+TwoChoose.lean  SHA-256 6f9e434967da2cc4e9346b0ad69932358a47bd483a2d7b745f5bc3785b911fee
+  TwoStep.atom_reads [Classical.choice, Quot.sound, propext]
+  TwoStep.quiet_all [Classical.choice, Quot.sound, propext]
+  TwoStep.all_reads [Classical.choice, Quot.sound, propext]
+  TwoStep.chosen [Classical.choice, Quot.sound, propext]
+  TwoStep.index_inj [Classical.choice, Quot.sound, propext]
+  TwoStep.other_zero [Classical.choice, Quot.sound, propext]
+  TwoStep.center_reads [Classical.choice, Quot.sound, propext]
+  TwoStep.component_onto [Classical.choice, Quot.sound, propext]
+  TwoStep.width_le [Classical.choice, Quot.sound, propext]
+  TwoStep.anchor_fixed [Classical.choice, Quot.sound, propext]
+  TwoStep.vertex_image [Classical.choice, Quot.sound, propext]
+  TwoStep.index_atom [Classical.choice, Quot.sound, propext]
+  TwoStep.along_inj [Classical.choice, Quot.sound, propext]
+  TwoStep.vertex_inj [Classical.choice, Quot.sound, propext]
+TwoClosed.lean  SHA-256 cf1195a3206d554cfbb4f4ed5bbf13fd79bb45915087c886a21360fcd856c595
+  TwoStep.closed_only [Classical.choice, Quot.sound, propext]
+  TwoStep.closed_selected [Classical.choice, Quot.sound, propext]
+  TwoStep.cont_lift [Classical.choice, Quot.sound, propext]
+  TwoStep.compact_splitting [Classical.choice, Quot.sound, propext]
+TwoCompose.lean  SHA-256 b99ee88e473c4e8ef70730d4e2088105bfb7325c676243b47601d1bc0374f5b6
+  TwoStep.a_zero [Classical.choice, Quot.sound, propext]
+  TwoStep.vertex_comp [Classical.choice, Quot.sound, propext]
+  TwoStep.vertex_project [Classical.choice, Quot.sound, propext]
+TwoMain.lean  SHA-256 c927fbe67472c6fcbfebae6de2eae6446460b9821bc50404ae4fe46ab3915756
+  TwoStep.classification [Classical.choice, Quot.sound, propext]
+  TwoStep.unique_selected [Classical.choice, Quot.sound, propext]
+  TwoStep.hopficity [Classical.choice, Quot.sound, propext]
+TwoMap.lean  SHA-256 71fa711e08f12f5eca0b88835fc61b6ba86d954f87383db81c32889d3cf348e7
+  TwoStep.on_center [Classical.choice, Quot.sound, propext]
+  TwoStep.add_gamma [Classical.choice, Quot.sound, propext]
+  TwoStep.zero_gamma [Classical.choice, Quot.sound, propext]
+  TwoStep.pull_comm [Classical.choice, Quot.sound, propext]
+  TwoStep.component_zero [Classical.choice, Quot.sound, propext]
+  TwoStep.probe_map [Classical.choice, Quot.sound, propext]
+  TwoStep.onto_pair [Classical.choice, Quot.sound, propext]
+  TwoStep.onto_gamma [Classical.choice, Quot.sound, propext]
+  TwoStep.gamma_sum [Classical.choice, Quot.sound, propext]
+  TwoStep.gamma_window [Classical.choice, Quot.sound, propext]
+TwoOnto.lean  SHA-256 360cfb097945769b43925fb6aff56770eae58e00efdde45f6c867522b415a94a
+  TwoStep.index_surj [Classical.choice, Quot.sound, propext]
+  TwoStep.selected_all [Classical.choice, Quot.sound, propext]
+  TwoStep.epi_inj_iff [Classical.choice, Quot.sound, propext]
+  TwoStep.along_surj []
+TwoProbe.lean  SHA-256 b1e5f4ddfa26288c77f79b3e6878efadf95c6805f81c1142c3c5984e5a76bf52
+  TwoStep.any_enabled [Classical.choice, Quot.sound, propext]
+  TwoStep.big_quiet [Classical.choice, Quot.sound, propext]
+  TwoStep.read_of_enabled [Classical.choice, Quot.sound, propext]
+  TwoStep.read_zero [Quot.sound, propext]
+  TwoStep.read_unique [Classical.choice, Quot.sound, propext]
+  TwoStep.distinguish [Classical.choice, Quot.sound, propext]
+TwoProduct.lean  SHA-256 27ea26fe569b5a521f3d8c20c9ef8a68bafc9906cb0549111b516a940daa4b7e
+  TwoStep.times_center [Quot.sound, propext]
+  TwoStep.center_times [Quot.sound, propext]
+  TwoStep.times_assoc [Quot.sound, propext]
+  TwoStep.commute [Quot.sound, propext]
+  TwoStep.comm_value [Quot.sound, propext]
+  TwoStep.probe [Quot.sound, propext]
+  TwoStep.central [Classical.choice, Quot.sound, propext]
+  TwoStep.probe_mark [Classical.choice, Quot.sound, propext]
+TwoProject.lean  SHA-256 a697cd15d26200d000de6c92b87bb1accaaf9218f7e6a26463f8048b29d1034a
+  TwoStep.project_mul [Classical.choice, Quot.sound, propext]
+  TwoStep.selectData_onto [Classical.choice, Quot.sound, propext]
+  TwoStep.project_onto [Classical.choice, Quot.sound, propext]
+  TwoStep.select_cont [Classical.choice, Quot.sound, propext]
+  TwoStep.project_cont [Classical.choice, Quot.sound, propext]
+TwoRelabel.lean  SHA-256 957735fed84d66586ae5304c546bff7aeb392fbb7ae68ee2e7103526b60914ba
+  TwoStep.route_width [Quot.sound, propext]
+  TwoStep.along_one [propext]
+  TwoStep.route_bits [Classical.choice, Quot.sound, propext]
+  TwoStep.route_inj [Classical.choice, Quot.sound, propext]
+  TwoStep.route_wt [Classical.choice, Quot.sound, propext]
+TwoReturn.lean  SHA-256 c1294311429e51599c8dfcc9c38fbeb91d7d0284c47eda92523163e5d306244c
+  TwoStep.lift_selected [Classical.choice, Quot.sound, propext]
+  TwoStep.lift_eq [Classical.choice, Quot.sound, propext]
+  TwoStep.lift_times [Classical.choice, Quot.sound, propext]
+  TwoStep.lift_unique [Classical.choice, Quot.sound, propext]
+  TwoStep.lift_range [Classical.choice, Quot.sound, propext]
+  TwoStep.canonical_splitting [Classical.choice, Quot.sound, propext]
+TwoSelected.lean  SHA-256 644a79b612f9cf58c5f2100823f1c98465efbb2c03d8a3c915c11a363cbfe0dd
+  TwoStep.data_extend [Classical.choice, Quot.sound, propext]
+  TwoStep.center_selected_onto [Classical.choice, Quot.sound, propext]
+  TwoStep.onto_selected [Classical.choice, Quot.sound, propext]
+  TwoStep.inj_selected [Classical.choice, Quot.sound, propext]
+TwoSupport.lean  SHA-256 73d038360d2fafbad1502cacd3ab840c44f2fe599c85a4c35e40aca973cb51ae
+  TwoStep.keep_ok [Classical.choice, Quot.sound, propext]
+  TwoStep.keep_on [Classical.choice, Quot.sound, propext]
+  TwoStep.only_eq [Classical.choice, Quot.sound, propext]
+  TwoStep.selected_mul [Classical.choice, Quot.sound, propext]
+  TwoStep.cut_selected [Classical.choice, Quot.sound, propext]
+  TwoStep.cut_center [Classical.choice, Quot.sound, propext]
+TwoTopology.lean  SHA-256 e476fc3bb8053a0a671a0676601736db8d36d746c9a447d4f1176e81694f3d40
+  TwoStep.cont_a [Classical.choice, Quot.sound, propext]
+  TwoStep.cont_b [Classical.choice, Quot.sound, propext]
+  TwoStep.cont_c [Classical.choice, Quot.sound, propext]
+  TwoStep.cont_center [Classical.choice, Quot.sound, propext]
+  TwoStep.finite_reads [Classical.choice, Quot.sound, propext]
+TwoTriangle.lean  SHA-256 d3f5df458ebd0c5257c678afc8edfc63098a95f2f9f8d4a9b190e691ef1221bc
+  TwoStep.shift [Classical.choice, Quot.sound, propext]
+  TwoStep.inject_comp [Classical.choice, Quot.sound, propext]
+  TwoStep.center_iff [Classical.choice, Quot.sound, propext]
+  TwoStep.x_iff [Classical.choice, Quot.sound, propext]
+  TwoStep.val_a_iff [Classical.choice, Quot.sound, propext]
+  TwoStep.y_formula [Classical.choice, Quot.sound, propext]
+  TwoStep.val_b_iff [Classical.choice, Quot.sound, propext]
+TwoWeights.lean  SHA-256 673ecbdcfa69badbc9eeeabeafeedba17f9fa58852bcfb800355b5ce14e3ee70
+  TwoStep.first_mem [Quot.sound, propext]
+  TwoStep.pair_vertex [Quot.sound, propext]
+  TwoStep.pair_anchor [Quot.sound, propext]
+  TwoStep.two_vertices [Quot.sound, propext]
+  TwoStep.bits_inj [Quot.sound, propext]
+  TwoStep.wt_atom [Quot.sound, propext]
+  TwoStep.wt_zero [Quot.sound, propext]
+  TwoStep.wt_add [Quot.sound, propext]
+  TwoStep.wt_unit [Classical.choice, Quot.sound, propext]
+  TwoStep.wt_ne [Classical.choice, Quot.sound, propext]
+  TwoStep.wt_one [Classical.choice, Quot.sound, propext]
+
+17 local modules passed.
+Exit status 0.
